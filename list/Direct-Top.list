@@ -1,0 +1,11 @@
+# 直连修正白名单（最高优先级，先于所有服务组）
+# 只放"永远不该走代理"的域名；误加会导致选了代理仍然直连
+
+# Google 服务里的中国域名，Direct.list 中也有，提前直连避免被 Google 组带走
+DOMAIN-SUFFIX,googleapis.cn
+
+# 抖音/抖音火山国内 CDN，避免 TikTok 组切代理后受影响
+DOMAIN-SUFFIX,snssdk.com
+
+# 中国国家域名统一直连，避免被 Apple/Microsoft/Amazon/Sony/Nintendo 等列表按服务组代理
+DOMAIN-SUFFIX,cn
