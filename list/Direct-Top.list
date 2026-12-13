@@ -2,7 +2,9 @@
 # 只放"永远不该走代理"的域名；误加会导致选了代理仍然直连
 
 # Google 服务里的中国域名，Direct.list 中也有，提前直连避免被 Google 组带走
+DOMAIN-SUFFIX,xn--ngstr-lra8j.com
 DOMAIN-SUFFIX,googleapis.cn
+DOMAIN-SUFFIX,opencode.ai
 
 # 抖音/抖音火山国内 CDN，避免 TikTok 组切代理后受影响
 DOMAIN-SUFFIX,snssdk.com
