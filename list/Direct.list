@@ -1,8 +1,14 @@
 # 直连补充列表(国内域名不解析时，防止走代理使用)
 
-# google 直连域名
+# 自定义直连
 DOMAIN-SUFFIX,xn--ngstr-lra8j.com
 DOMAIN-SUFFIX,googleapis.cn
+DOMAIN-SUFFIX,opencode.ai
+DOMAIN-SUFFIX,tesoon.com
+DOMAIN-SUFFIX,weilainao.com
+DOMAIN-SUFFIX,wln100.com
+DOMAIN-SUFFIX,mengdian.tech
+DOMAIN-SUFFIX,liyingying.site
 
 # MyList
 # 域名后缀匹配
