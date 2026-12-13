@@ -4,6 +4,8 @@
 # Google 服务里的中国域名，Direct.list 中也有，提前直连避免被 Google 组带走
 DOMAIN-SUFFIX,xn--ngstr-lra8j.com
 DOMAIN-SUFFIX,googleapis.cn
+
+# OpenCode（AI 编程工具）官方服务，国内可直连
 DOMAIN-SUFFIX,opencode.ai
 
 # 抖音/抖音火山国内 CDN，避免 TikTok 组切代理后受影响
